@@ -1,0 +1,1180 @@
+{
+  "times": [
+    {
+      "id": 1,
+      "nome": "Cruzeiro",
+      "apelido": "Raposa",
+      "descricaoCurta": "O primeiro campeão da Tríplice Coroa no Brasil e bicampeão da Libertadores.",
+      "descricaoCompleta": "Fundado por imigrantes italianos como Palestra Itália, o Cruzeiro adotou o nome atual em 1942. Dono de uma das maiores coleções de taças do país, foi o primeiro clube brasileiro a conquistar a Tríplice Coroa (Mineiro, Copa do Brasil e Brasileirão) em 2003 e soma seis Copas do Brasil, recorde nacional.",
+      "imagem": "assets/img/escudos/cruzeiro.png",
+      "imagemPrincipal": "assets/img/fotos/cruzeiro-estadio.jpg",
+      "categoria": "Multicampeão da Libertadores",
+      "estado": "Minas Gerais",
+      "uf": "MG",
+      "cidade": "Belo Horizonte",
+      "fundacao": 1921,
+      "cores": "Azul e branco",
+      "mascote": "Raposa",
+      "estadio": "Mineirão",
+      "capacidade": "61.000",
+      "torcida": "8 milhões",
+      "tags": [
+        "Belo Horizonte",
+        "Mineirão",
+        "Raposa",
+        "Libertadores",
+        "Brasileirão"
+      ],
+      "destaque": true,
+      "titulos": {
+        "internacionais": "2 Libertadores",
+        "nacionais": "4 Brasileirões e 6 Copas do Brasil",
+        "estaduais": "38 Campeonatos Mineiros"
+      },
+      "recordes": {
+        "artilheiro": "Tostão — 249 gols",
+        "maisJogos": "Fábio — 976 jogos",
+        "publico": "132.834 (Mineirão, 1997)"
+      },
+      "momentoHistorico": "9 x 2 sobre o Atlético, em 1927",
+      "rival": "Atlético Mineiro",
+      "coordenadas": {
+        "lat": -19.8658,
+        "lng": -43.9711
+      },
+      "temporada2026": {
+        "competicao": "Brasileirão Série A 2026",
+        "posicao": 3,
+        "pontos": 69,
+        "jogos": 37,
+        "vitorias": 21,
+        "empates": 6,
+        "derrotas": 10,
+        "golsPro": 60,
+        "golsContra": 50,
+        "fonte": "ESPN",
+        "atualizadoEm": "2026-12-01"
+      },
+      "nomesApi": [
+        "Cruzeiro"
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "Atlético Mineiro",
+      "apelido": "Galo",
+      "descricaoCurta": "O clube mais antigo em atividade de BH, campeão da Libertadores em 2013.",
+      "descricaoCompleta": "O Galo é o maior campeão mineiro e viveu duas eras de ouro recentes: a Libertadores de 2013, com viradas históricas no Independência, e a temporada de 2021, quando levou Brasileirão e Copa do Brasil. Em 2023 inaugurou a Arena MRV, seu estádio próprio.",
+      "imagem": "assets/img/escudos/atletico-mg.png",
+      "imagemPrincipal": "assets/img/fotos/atletico-mg-estadio.jpg",
+      "categoria": "Campeão da Libertadores",
+      "estado": "Minas Gerais",
+      "uf": "MG",
+      "cidade": "Belo Horizonte",
+      "fundacao": 1908,
+      "cores": "Preto e branco",
+      "mascote": "Galo",
+      "estadio": "Arena MRV",
+      "capacidade": "44.900",
+      "torcida": "10 milhões",
+      "tags": [
+        "Belo Horizonte",
+        "Arena MRV",
+        "Galo",
+        "Libertadores",
+        "Brasileirão"
+      ],
+      "destaque": true,
+      "titulos": {
+        "internacionais": "1 Libertadores e 2 Copas Conmebol",
+        "nacionais": "3 Brasileirões e 2 Copas do Brasil",
+        "estaduais": "50 Campeonatos Mineiros"
+      },
+      "recordes": {
+        "artilheiro": "Reinaldo — 255 gols",
+        "maisJogos": "João Leite — 684 jogos",
+        "publico": "115.142 (Mineirão, 1980)"
+      },
+      "momentoHistorico": "Final da Libertadores de 2013 contra o Olimpia",
+      "rival": "Cruzeiro",
+      "coordenadas": {
+        "lat": -19.929861,
+        "lng": -44.01444
+      },
+      "temporada2026": {
+        "competicao": "Brasileirão Série A 2026",
+        "posicao": 8,
+        "pontos": 52,
+        "jogos": 36,
+        "vitorias": 14,
+        "empates": 10,
+        "derrotas": 12,
+        "golsPro": 45,
+        "golsContra": 41,
+        "fonte": "ESPN",
+        "atualizadoEm": "2026-12-01"
+      },
+      "nomesApi": [
+        "Atlético Mineiro",
+        "Atletico-MG",
+        "Atlético-MG",
+        "CA Mineiro"
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "América Mineiro",
+      "apelido": "Coelho",
+      "descricaoCurta": "Dono do recorde de dez títulos mineiros seguidos, entre 1916 e 1925.",
+      "descricaoCompleta": "O Coelho foi a primeira potência do futebol mineiro: ganhou dez estaduais consecutivos, marca que nenhum outro clube do estado igualou. É dono do Independência, estádio que recebeu jogos da Copa do Mundo de 1950.",
+      "imagem": "assets/img/escudos/america.png",
+      "imagemPrincipal": "assets/img/fotos/america-estadio.jpg",
+      "categoria": "Campeão da Série B",
+      "estado": "Minas Gerais",
+      "uf": "MG",
+      "cidade": "Belo Horizonte",
+      "fundacao": 1912,
+      "cores": "Verde e preto",
+      "mascote": "Coelho",
+      "estadio": "Independência",
+      "capacidade": "23.000",
+      "torcida": "1,5 milhão",
+      "tags": [
+        "Belo Horizonte",
+        "Independência",
+        "Coelho"
+      ],
+      "destaque": false,
+      "titulos": {
+        "internacionais": "Nenhum",
+        "nacionais": "Série B (1997) e Série C (2009)",
+        "estaduais": "16 Campeonatos Mineiros"
+      },
+      "recordes": {
+        "artilheiro": "Zé Carlos — recordista histórico",
+        "maisJogos": "Dirceu Krüger — recordista de partidas",
+        "publico": "40.961 (Independência, 1974)"
+      },
+      "momentoHistorico": "Decacampeonato mineiro, de 1916 a 1925",
+      "rival": "Atlético Mineiro",
+      "coordenadas": {
+        "lat": -19.9083,
+        "lng": -43.9178
+      },
+      "temporada2026": {
+        "competicao": "Brasileirão Série B 2026",
+        "posicao": 19,
+        "pontos": 29,
+        "jogos": 38,
+        "vitorias": 8,
+        "empates": 5,
+        "derrotas": 25,
+        "golsPro": 27,
+        "golsContra": 57,
+        "fonte": "ESPN",
+        "atualizadoEm": "2026-12-01"
+      }
+    },
+    {
+      "id": 4,
+      "nome": "São Paulo FC",
+      "apelido": "Tricolor Paulista",
+      "descricaoCurta": "Tricampeão da Libertadores e do Mundial, dono do maior estádio privado do país.",
+      "descricaoCompleta": "O São Paulo viveu sua era dourada nos anos 1990 com Telê Santana, conquistando Libertadores e Mundial em sequência. Entre 2006 e 2008 tornou-se o primeiro tricampeão brasileiro consecutivo da era dos pontos corridos.",
+      "imagem": "assets/img/escudos/sao-paulo.png",
+      "imagemPrincipal": "assets/img/fotos/sao-paulo-estadio.jpg",
+      "categoria": "Campeão Mundial",
+      "estado": "São Paulo",
+      "uf": "SP",
+      "cidade": "São Paulo",
+      "fundacao": 1930,
+      "cores": "Vermelho, branco e preto",
+      "mascote": "Santo Paulo",
+      "estadio": "Morumbi",
+      "capacidade": "67.000",
+      "torcida": "12 milhões",
+      "tags": [
+        "São Paulo",
+        "Morumbi",
+        "Tricolor Paulista",
+        "Mundial",
+        "Libertadores",
+        "Brasileirão"
+      ],
+      "destaque": true,
+      "titulos": {
+        "internacionais": "3 Libertadores e 3 Mundiais",
+        "nacionais": "6 Brasileirões e 1 Copa do Brasil",
+        "estaduais": "22 Campeonatos Paulistas"
+      },
+      "recordes": {
+        "artilheiro": "Serginho Chulapa — 242 gols",
+        "maisJogos": "Rogério Ceni — 1.237 jogos",
+        "publico": "146.082 (Morumbi, 1977)"
+      },
+      "momentoHistorico": "Tricampeonato brasileiro seguido, de 2006 a 2008",
+      "rival": "Corinthians",
+      "coordenadas": {
+        "lat": -23.6,
+        "lng": -46.7203
+      },
+      "temporada2026": {
+        "competicao": "Brasileirão Série A 2026",
+        "posicao": 10,
+        "pontos": 48,
+        "jogos": 37,
+        "vitorias": 13,
+        "empates": 9,
+        "derrotas": 15,
+        "golsPro": 43,
+        "golsContra": 42,
+        "fonte": "ESPN",
+        "atualizadoEm": "2026-12-01"
+      },
+      "nomesApi": [
+        "São Paulo"
+      ]
+    },
+    {
+      "id": 5,
+      "nome": "Corinthians",
+      "apelido": "Timão",
+      "descricaoCurta": "Clube do povo, bicampeão mundial e dono da segunda maior torcida do Brasil.",
+      "descricaoCompleta": "Fundado por operários no bairro do Bom Retiro, o Corinthians construiu a fama de time do povo. Em 2012 conquistou a Libertadores invicto e, meses depois, o Mundial sobre o Chelsea, no Japão.",
+      "imagem": "assets/img/escudos/corinthians.png",
+      "imagemPrincipal": "assets/img/fotos/corinthians-estadio.jpg",
+      "categoria": "Campeão Mundial",
+      "estado": "São Paulo",
+      "uf": "SP",
+      "cidade": "São Paulo",
+      "fundacao": 1910,
+      "cores": "Preto e branco",
+      "mascote": "Mosqueteiro",
+      "estadio": "Neo Química Arena",
+      "capacidade": "48.900",
+      "torcida": "30 milhões",
+      "tags": [
+        "São Paulo",
+        "Neo Química Arena",
+        "Timão",
+        "Mundial",
+        "Libertadores",
+        "Brasileirão"
+      ],
+      "destaque": true,
+      "titulos": {
+        "internacionais": "1 Libertadores e 2 Mundiais",
+        "nacionais": "7 Brasileirões e 4 Copas do Brasil",
+        "estaduais": "31 Campeonatos Paulistas"
+      },
+      "recordes": {
+        "artilheiro": "Cláudio — 305 gols",
+        "maisJogos": "Wladimir — 806 jogos",
+        "publico": "146.082 (Morumbi, 1977)"
+      },
+      "momentoHistorico": "Libertadores invicta de 2012 sobre o Boca Juniors",
+      "rival": "Palmeiras",
+      "coordenadas": {
+        "lat": -23.5453,
+        "lng": -46.4742
+      },
+      "temporada2026": {
+        "competicao": "Brasileirão Série A 2026",
+        "posicao": 15,
+        "pontos": 41,
+        "jogos": 36,
+        "vitorias": 10,
+        "empates": 11,
+        "derrotas": 15,
+        "golsPro": 41,
+        "golsContra": 43,
+        "fonte": "ESPN",
+        "atualizadoEm": "2026-12-01"
+      },
+      "nomesApi": [
+        "Corinthians"
+      ]
+    },
+    {
+      "id": 6,
+      "nome": "Santos",
+      "apelido": "Peixe",
+      "descricaoCurta": "O time de Pelé, bicampeão mundial em 1962 e 1963.",
+      "descricaoCompleta": "A Vila Belmiro foi o palco onde Pelé encantou o mundo. Nos anos 1960, o Santos excursionava pelos cinco continentes e conquistou dois Mundiais. Em 2011, com Neymar, voltou a vencer a Libertadores.",
+      "imagem": "assets/img/escudos/santos.png",
+      "imagemPrincipal": "assets/img/fotos/santos-estadio.jpg",
+      "categoria": "Campeão Mundial",
+      "estado": "São Paulo",
+      "uf": "SP",
+      "cidade": "Santos",
+      "fundacao": 1912,
+      "cores": "Preto e branco",
+      "mascote": "Baleia",
+      "estadio": "Vila Belmiro",
+      "capacidade": "17.900",
+      "torcida": "5 milhões",
+      "tags": [
+        "Santos",
+        "Vila Belmiro",
+        "Peixe",
+        "Mundial",
+        "Libertadores",
+        "Brasileirão"
+      ],
+      "destaque": false,
+      "titulos": {
+        "internacionais": "3 Libertadores e 2 Mundiais",
+        "nacionais": "8 Brasileirões e 1 Copa do Brasil",
+        "estaduais": "22 Campeonatos Paulistas"
+      },
+      "recordes": {
+        "artilheiro": "Pelé — mais de 1.000 gols",
+        "maisJogos": "Pelé — 1.116 jogos",
+        "publico": "32.989 (Vila Belmiro, 1964)"
+      },
+      "momentoHistorico": "Pelé marca 8 gols no 11 x 0 sobre o Botafogo-SP, em 1964",
+      "rival": "Corinthians",
+      "coordenadas": {
+        "lat": -23.9511,
+        "lng": -46.3389
+      },
+      "temporada2026": {
+        "competicao": "Brasileirão Série A 2026",
+        "posicao": 7,
+        "pontos": 53,
+        "jogos": 37,
+        "vitorias": 14,
+        "empates": 11,
+        "derrotas": 12,
+        "golsPro": 54,
+        "golsContra": 53,
+        "fonte": "ESPN",
+        "atualizadoEm": "2026-12-01"
+      },
+      "nomesApi": [
+        "Santos"
+      ]
+    },
+    {
+      "id": 7,
+      "nome": "Palmeiras",
+      "apelido": "Verdão",
+      "descricaoCurta": "Maior campeão brasileiro, com 12 títulos, e tricampeão da Libertadores.",
+      "descricaoCompleta": "Nascido como Palestra Itália, o Palmeiras é o clube com mais Brasileirões. A Academia de Ademir da Guia marcou os anos 1960 e 1970, e a era recente rendeu o bicampeonato da Libertadores em 2020 e 2021.",
+      "imagem": "assets/img/escudos/palmeiras.png",
+      "imagemPrincipal": "assets/img/fotos/palmeiras-estadio.jpg",
+      "categoria": "Multicampeão da Libertadores",
+      "estado": "São Paulo",
+      "uf": "SP",
+      "cidade": "São Paulo",
+      "fundacao": 1914,
+      "cores": "Verde e branco",
+      "mascote": "Periquito e Porco",
+      "estadio": "Allianz Parque",
+      "capacidade": "43.700",
+      "torcida": "15 milhões",
+      "tags": [
+        "São Paulo",
+        "Allianz Parque",
+        "Verdão",
+        "Libertadores",
+        "Brasileirão"
+      ],
+      "destaque": true,
+      "titulos": {
+        "internacionais": "3 Libertadores",
+        "nacionais": "12 Brasileirões e 4 Copas do Brasil",
+        "estaduais": "27 Campeonatos Paulistas"
+      },
+      "recordes": {
+        "artilheiro": "Heitor — 284 gols",
+        "maisJogos": "Ademir da Guia — 901 jogos",
+        "publico": "44.891 (Allianz Parque)"
+      },
+      "momentoHistorico": "Bicampeonato da Libertadores, 2020 e 2021",
+      "rival": "Corinthians",
+      "coordenadas": {
+        "lat": -23.5275,
+        "lng": -46.6789
+      },
+      "temporada2026": {
+        "competicao": "Brasileirão Série A 2026",
+        "posicao": 2,
+        "pontos": 74,
+        "jogos": 37,
+        "vitorias": 21,
+        "empates": 11,
+        "derrotas": 5,
+        "golsPro": 64,
+        "golsContra": 29,
+        "fonte": "ESPN",
+        "atualizadoEm": "2026-12-01"
+      },
+      "nomesApi": [
+        "Palmeiras"
+      ]
+    },
+    {
+      "id": 8,
+      "nome": "Flamengo",
+      "apelido": "Mengão",
+      "descricaoCurta": "Dono da maior torcida do Brasil e tetracampeão da Libertadores.",
+      "descricaoCompleta": "Nascido como clube de remo, o Flamengo formou sua seção de futebol em 1911. A geração de Zico conquistou Libertadores e Mundial em 1981, e a era recente trouxe as Libertadores de 2019, 2022 e 2025.",
+      "imagem": "assets/img/escudos/flamengo.png",
+      "imagemPrincipal": "assets/img/fotos/flamengo-estadio.jpg",
+      "categoria": "Campeão Mundial",
+      "estado": "Rio de Janeiro",
+      "uf": "RJ",
+      "cidade": "Rio de Janeiro",
+      "fundacao": 1895,
+      "cores": "Vermelho e preto",
+      "mascote": "Urubu",
+      "estadio": "Maracanã",
+      "capacidade": "78.800",
+      "torcida": "40 milhões",
+      "tags": [
+        "Rio de Janeiro",
+        "Maracanã",
+        "Mengão",
+        "Mundial",
+        "Libertadores",
+        "Brasileirão"
+      ],
+      "destaque": true,
+      "titulos": {
+        "internacionais": "4 Libertadores e 1 Mundial",
+        "nacionais": "9 Brasileirões e 5 Copas do Brasil",
+        "estaduais": "39 Campeonatos Cariocas"
+      },
+      "recordes": {
+        "artilheiro": "Zico — 508 gols",
+        "maisJogos": "Júnior — 876 jogos",
+        "publico": "194.603 (Fla-Flu no Maracanã, 1963)"
+      },
+      "momentoHistorico": "Mundial de 1981 sobre o Liverpool, em Tóquio",
+      "rival": "Fluminense",
+      "coordenadas": {
+        "lat": -22.9122,
+        "lng": -43.2302
+      },
+      "temporada2026": {
+        "competicao": "Brasileirão Série A 2026",
+        "posicao": 1,
+        "pontos": 81,
+        "jogos": 37,
+        "vitorias": 24,
+        "empates": 9,
+        "derrotas": 4,
+        "golsPro": 76,
+        "golsContra": 33,
+        "fonte": "ESPN",
+        "atualizadoEm": "2026-12-01"
+      },
+      "nomesApi": [
+        "Flamengo"
+      ]
+    },
+    {
+      "id": 9,
+      "nome": "Fluminense",
+      "apelido": "Tricolor das Laranjeiras",
+      "descricaoCurta": "Clube pioneiro do futebol carioca, campeão da Libertadores em 2023.",
+      "descricaoCompleta": "Fundado por jovens da elite carioca, o Fluminense disputou o primeiro jogo da Seleção Brasileira em seu estádio das Laranjeiras, em 1914. Em 2023, conquistou a inédita Libertadores no Maracanã.",
+      "imagem": "assets/img/escudos/fluminense.png",
+      "imagemPrincipal": "assets/img/fotos/fluminense-estadio.jpg",
+      "categoria": "Campeão da Libertadores",
+      "estado": "Rio de Janeiro",
+      "uf": "RJ",
+      "cidade": "Rio de Janeiro",
+      "fundacao": 1902,
+      "cores": "Grená, verde e branco",
+      "mascote": "Cartola",
+      "estadio": "Maracanã",
+      "capacidade": "78.800",
+      "torcida": "6 milhões",
+      "tags": [
+        "Rio de Janeiro",
+        "Maracanã",
+        "Tricolor das Laranjeiras",
+        "Libertadores",
+        "Brasileirão"
+      ],
+      "destaque": false,
+      "titulos": {
+        "internacionais": "1 Libertadores e 1 Recopa",
+        "nacionais": "4 Brasileirões e 1 Copa do Brasil",
+        "estaduais": "33 Campeonatos Cariocas"
+      },
+      "recordes": {
+        "artilheiro": "Waldo — 319 gols",
+        "maisJogos": "Castilho — 698 jogos",
+        "publico": "194.603 (Fla-Flu no Maracanã, 1963)"
+      },
+      "momentoHistorico": "Libertadores de 2023 sobre o Boca Juniors",
+      "rival": "Flamengo",
+      "coordenadas": {
+        "lat": -22.9122,
+        "lng": -43.2302
+      },
+      "temporada2026": {
+        "competicao": "Brasileirão Série A 2026",
+        "posicao": 4,
+        "pontos": 63,
+        "jogos": 37,
+        "vitorias": 18,
+        "empates": 9,
+        "derrotas": 10,
+        "golsPro": 57,
+        "golsContra": 43,
+        "fonte": "ESPN",
+        "atualizadoEm": "2026-12-01"
+      },
+      "nomesApi": [
+        "Fluminense"
+      ]
+    },
+    {
+      "id": 10,
+      "nome": "Botafogo",
+      "apelido": "Glorioso",
+      "descricaoCurta": "Clube de Garrincha e Nilton Santos, campeão da Libertadores em 2024.",
+      "descricaoCompleta": "O Botafogo cedeu à Seleção vários campeões mundiais de 1958 e 1962, como Garrincha, Nilton Santos e Didi. Em 2024 viveu o ano mais vitorioso da sua história, com Libertadores e Brasileirão.",
+      "imagem": "assets/img/escudos/botafogo.png",
+      "imagemPrincipal": "assets/img/fotos/botafogo-estadio.jpg",
+      "categoria": "Campeão da Libertadores",
+      "estado": "Rio de Janeiro",
+      "uf": "RJ",
+      "cidade": "Rio de Janeiro",
+      "fundacao": 1904,
+      "cores": "Preto e branco",
+      "mascote": "Manequinho",
+      "estadio": "Nilton Santos",
+      "capacidade": "44.700",
+      "torcida": "4 milhões",
+      "tags": [
+        "Rio de Janeiro",
+        "Nilton Santos",
+        "Glorioso",
+        "Libertadores",
+        "Brasileirão"
+      ],
+      "destaque": false,
+      "titulos": {
+        "internacionais": "1 Libertadores e 1 Copa Conmebol",
+        "nacionais": "3 Brasileirões",
+        "estaduais": "21 Campeonatos Cariocas"
+      },
+      "recordes": {
+        "artilheiro": "Quarentinha — 313 gols",
+        "maisJogos": "Nilton Santos — 723 jogos",
+        "publico": "43.810 (Nilton Santos)"
+      },
+      "momentoHistorico": "Libertadores e Brasileirão no mesmo ano, 2024",
+      "rival": "Flamengo",
+      "coordenadas": {
+        "lat": -22.8933,
+        "lng": -43.2922
+      },
+      "temporada2026": {
+        "competicao": "Brasileirão Série A 2026",
+        "posicao": 14,
+        "pontos": 43,
+        "jogos": 37,
+        "vitorias": 11,
+        "empates": 10,
+        "derrotas": 16,
+        "golsPro": 48,
+        "golsContra": 60,
+        "fonte": "ESPN",
+        "atualizadoEm": "2026-12-01"
+      },
+      "nomesApi": [
+        "Botafogo"
+      ]
+    },
+    {
+      "id": 11,
+      "nome": "Vasco da Gama",
+      "apelido": "Gigante da Colina",
+      "descricaoCurta": "Pioneiro na luta contra o racismo no futebol, campeão da Libertadores em 1998.",
+      "descricaoCompleta": "Em 1924, o Vasco recusou-se a excluir jogadores negros e operários do seu elenco, episódio conhecido como Resposta Histórica. Seus torcedores ergueram São Januário, inaugurado em 1927 como o maior estádio do país.",
+      "imagem": "assets/img/escudos/vasco.png",
+      "imagemPrincipal": "assets/img/fotos/vasco-estadio.jpg",
+      "categoria": "Campeão da Libertadores",
+      "estado": "Rio de Janeiro",
+      "uf": "RJ",
+      "cidade": "Rio de Janeiro",
+      "fundacao": 1898,
+      "cores": "Preto e branco",
+      "mascote": "Almirante",
+      "estadio": "São Januário",
+      "capacidade": "21.900",
+      "torcida": "8 milhões",
+      "tags": [
+        "Rio de Janeiro",
+        "São Januário",
+        "Gigante da Colina",
+        "Libertadores",
+        "Brasileirão"
+      ],
+      "destaque": false,
+      "titulos": {
+        "internacionais": "1 Libertadores",
+        "nacionais": "4 Brasileirões e 1 Copa do Brasil",
+        "estaduais": "24 Campeonatos Cariocas"
+      },
+      "recordes": {
+        "artilheiro": "Roberto Dinamite — 698 gols",
+        "maisJogos": "Roberto Dinamite — 1.110 jogos",
+        "publico": "40.279 (São Januário, 1978)"
+      },
+      "momentoHistorico": "Libertadores no ano do centenário, 1998",
+      "rival": "Flamengo",
+      "coordenadas": {
+        "lat": -22.8908,
+        "lng": -43.2283
+      },
+      "temporada2026": {
+        "competicao": "Brasileirão Série A 2026",
+        "posicao": 11,
+        "pontos": 47,
+        "jogos": 36,
+        "vitorias": 13,
+        "empates": 8,
+        "derrotas": 15,
+        "golsPro": 47,
+        "golsContra": 52,
+        "fonte": "ESPN",
+        "atualizadoEm": "2026-12-01"
+      },
+      "nomesApi": [
+        "Vasco"
+      ]
+    }
+  ],
+  "fotos": [
+    {
+      "id": 1,
+      "timeId": 1,
+      "titulo": "Mineirão, a casa celeste",
+      "imagem": "assets/img/fotos/cruzeiro-estadio.jpg"
+    },
+    {
+      "id": 2,
+      "timeId": 1,
+      "titulo": "A história do Cruzeiro",
+      "imagem": "assets/img/geral/historia.jpg"
+    },
+    {
+      "id": 3,
+      "timeId": 1,
+      "titulo": "As conquistas do Cruzeiro",
+      "imagem": "assets/img/geral/titulos.jpg"
+    },
+    {
+      "id": 4,
+      "timeId": 2,
+      "titulo": "Arena MRV, o estádio do Galo",
+      "imagem": "assets/img/fotos/atletico-mg-estadio.jpg"
+    },
+    {
+      "id": 5,
+      "timeId": 2,
+      "titulo": "A história do Atlético Mineiro",
+      "imagem": "assets/img/geral/historia.jpg"
+    },
+    {
+      "id": 6,
+      "timeId": 2,
+      "titulo": "As conquistas do Atlético Mineiro",
+      "imagem": "assets/img/geral/titulos.jpg"
+    },
+    {
+      "id": 7,
+      "timeId": 3,
+      "titulo": "Estádio Independência",
+      "imagem": "assets/img/fotos/america-estadio.jpg"
+    },
+    {
+      "id": 8,
+      "timeId": 3,
+      "titulo": "A história do América Mineiro",
+      "imagem": "assets/img/geral/historia.jpg"
+    },
+    {
+      "id": 9,
+      "timeId": 3,
+      "titulo": "As conquistas do América Mineiro",
+      "imagem": "assets/img/geral/titulos.jpg"
+    },
+    {
+      "id": 10,
+      "timeId": 4,
+      "titulo": "Estádio do Morumbi",
+      "imagem": "assets/img/fotos/sao-paulo-estadio.jpg"
+    },
+    {
+      "id": 11,
+      "timeId": 4,
+      "titulo": "A história do São Paulo FC",
+      "imagem": "assets/img/geral/historia.jpg"
+    },
+    {
+      "id": 12,
+      "timeId": 4,
+      "titulo": "As conquistas do São Paulo FC",
+      "imagem": "assets/img/geral/titulos.jpg"
+    },
+    {
+      "id": 13,
+      "timeId": 5,
+      "titulo": "Neo Química Arena, em Itaquera",
+      "imagem": "assets/img/fotos/corinthians-estadio.jpg"
+    },
+    {
+      "id": 14,
+      "timeId": 5,
+      "titulo": "A história do Corinthians",
+      "imagem": "assets/img/geral/historia.jpg"
+    },
+    {
+      "id": 15,
+      "timeId": 5,
+      "titulo": "As conquistas do Corinthians",
+      "imagem": "assets/img/geral/titulos.jpg"
+    },
+    {
+      "id": 16,
+      "timeId": 6,
+      "titulo": "Vila Belmiro, o alçapão santista",
+      "imagem": "assets/img/fotos/santos-estadio.jpg"
+    },
+    {
+      "id": 17,
+      "timeId": 6,
+      "titulo": "A história do Santos",
+      "imagem": "assets/img/geral/historia.jpg"
+    },
+    {
+      "id": 18,
+      "timeId": 6,
+      "titulo": "As conquistas do Santos",
+      "imagem": "assets/img/geral/titulos.jpg"
+    },
+    {
+      "id": 19,
+      "timeId": 7,
+      "titulo": "Allianz Parque",
+      "imagem": "assets/img/fotos/palmeiras-estadio.jpg"
+    },
+    {
+      "id": 20,
+      "timeId": 7,
+      "titulo": "A história do Palmeiras",
+      "imagem": "assets/img/geral/historia.jpg"
+    },
+    {
+      "id": 21,
+      "timeId": 7,
+      "titulo": "As conquistas do Palmeiras",
+      "imagem": "assets/img/geral/titulos.jpg"
+    },
+    {
+      "id": 22,
+      "timeId": 8,
+      "titulo": "Maracanã visto do alto",
+      "imagem": "assets/img/fotos/flamengo-estadio.jpg"
+    },
+    {
+      "id": 23,
+      "timeId": 8,
+      "titulo": "A história do Flamengo",
+      "imagem": "assets/img/geral/historia.jpg"
+    },
+    {
+      "id": 24,
+      "timeId": 8,
+      "titulo": "As conquistas do Flamengo",
+      "imagem": "assets/img/geral/titulos.jpg"
+    },
+    {
+      "id": 25,
+      "timeId": 9,
+      "titulo": "Maracanã, casa do Fluminense",
+      "imagem": "assets/img/fotos/fluminense-estadio.jpg"
+    },
+    {
+      "id": 26,
+      "timeId": 9,
+      "titulo": "A história do Fluminense",
+      "imagem": "assets/img/geral/historia.jpg"
+    },
+    {
+      "id": 27,
+      "timeId": 9,
+      "titulo": "As conquistas do Fluminense",
+      "imagem": "assets/img/geral/titulos.jpg"
+    },
+    {
+      "id": 28,
+      "timeId": 10,
+      "titulo": "Estádio Nilton Santos",
+      "imagem": "assets/img/fotos/botafogo-estadio.jpg"
+    },
+    {
+      "id": 29,
+      "timeId": 10,
+      "titulo": "A história do Botafogo",
+      "imagem": "assets/img/geral/historia.jpg"
+    },
+    {
+      "id": 30,
+      "timeId": 10,
+      "titulo": "As conquistas do Botafogo",
+      "imagem": "assets/img/geral/titulos.jpg"
+    },
+    {
+      "id": 31,
+      "timeId": 11,
+      "titulo": "Fachada de São Januário",
+      "imagem": "assets/img/fotos/vasco-estadio.jpg"
+    },
+    {
+      "id": 32,
+      "timeId": 11,
+      "titulo": "A história do Vasco da Gama",
+      "imagem": "assets/img/geral/historia.jpg"
+    },
+    {
+      "id": 33,
+      "timeId": 11,
+      "titulo": "As conquistas do Vasco da Gama",
+      "imagem": "assets/img/geral/titulos.jpg"
+    }
+  ],
+  "categorias": [
+    {
+      "id": 1,
+      "nome": "Campeão Mundial",
+      "descricao": "Clubes que já conquistaram o título mundial de clubes."
+    },
+    {
+      "id": 2,
+      "nome": "Multicampeão da Libertadores",
+      "descricao": "Clubes com mais de uma Libertadores, sem título mundial."
+    },
+    {
+      "id": 3,
+      "nome": "Campeão da Libertadores",
+      "descricao": "Clubes com uma conquista da Copa Libertadores."
+    },
+    {
+      "id": 4,
+      "nome": "Campeão da Série B",
+      "descricao": "Clubes cujo maior título nacional é a Série B do Brasileirão."
+    }
+  ],
+  "estados": [
+    {
+      "id": 1,
+      "nome": "Minas Gerais",
+      "sigla": "MG"
+    },
+    {
+      "id": 2,
+      "nome": "São Paulo",
+      "sigla": "SP"
+    },
+    {
+      "id": 3,
+      "nome": "Rio de Janeiro",
+      "sigla": "RJ"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "187cb7e5-e097-4224-8bc7-b610c855e2b1",
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador do Sistema",
+      "email": "admin@abc.com",
+      "admin": true
+    },
+    {
+      "id": "ec37c83d-4b7f-458d-9e10-3fda7d37cd3e",
+      "login": "user",
+      "senha": "123",
+      "nome": "Usuario Comum",
+      "email": "user@abc.com",
+      "admin": false
+    }
+  ],
+  "tabelaBrasileirao": {
+    "competicao": "Brasileirão Série A 2026",
+    "fonte": "ESPN",
+    "atualizadoEm": "2026-12-01T12:00:00-03:00",
+    "rodada": 37,
+    "tabela": [
+      {
+        "posicao": 1,
+        "nome": "Flamengo",
+        "escudo": null,
+        "jogos": 37,
+        "vitorias": 24,
+        "empates": 9,
+        "derrotas": 4,
+        "golsPro": 76,
+        "golsContra": 33,
+        "saldo": 43,
+        "pontos": 81
+      },
+      {
+        "posicao": 2,
+        "nome": "Palmeiras",
+        "escudo": null,
+        "jogos": 37,
+        "vitorias": 21,
+        "empates": 11,
+        "derrotas": 5,
+        "golsPro": 64,
+        "golsContra": 29,
+        "saldo": 35,
+        "pontos": 74
+      },
+      {
+        "posicao": 3,
+        "nome": "Cruzeiro",
+        "escudo": null,
+        "jogos": 37,
+        "vitorias": 21,
+        "empates": 6,
+        "derrotas": 10,
+        "golsPro": 60,
+        "golsContra": 50,
+        "saldo": 10,
+        "pontos": 69
+      },
+      {
+        "posicao": 4,
+        "nome": "Fluminense",
+        "escudo": null,
+        "jogos": 37,
+        "vitorias": 18,
+        "empates": 9,
+        "derrotas": 10,
+        "golsPro": 57,
+        "golsContra": 43,
+        "saldo": 14,
+        "pontos": 63
+      },
+      {
+        "posicao": 5,
+        "nome": "Athletico Paranaense",
+        "escudo": null,
+        "jogos": 36,
+        "vitorias": 16,
+        "empates": 9,
+        "derrotas": 11,
+        "golsPro": 56,
+        "golsContra": 47,
+        "saldo": 9,
+        "pontos": 57
+      },
+      {
+        "posicao": 6,
+        "nome": "Bahia",
+        "escudo": null,
+        "jogos": 37,
+        "vitorias": 15,
+        "empates": 12,
+        "derrotas": 10,
+        "golsPro": 52,
+        "golsContra": 47,
+        "saldo": 5,
+        "pontos": 57
+      },
+      {
+        "posicao": 7,
+        "nome": "Santos",
+        "escudo": null,
+        "jogos": 37,
+        "vitorias": 14,
+        "empates": 11,
+        "derrotas": 12,
+        "golsPro": 54,
+        "golsContra": 53,
+        "saldo": 1,
+        "pontos": 53
+      },
+      {
+        "posicao": 8,
+        "nome": "Atlético-MG",
+        "escudo": null,
+        "jogos": 36,
+        "vitorias": 14,
+        "empates": 10,
+        "derrotas": 12,
+        "golsPro": 45,
+        "golsContra": 41,
+        "saldo": 4,
+        "pontos": 52
+      },
+      {
+        "posicao": 9,
+        "nome": "Red Bull Bragantino",
+        "escudo": null,
+        "jogos": 36,
+        "vitorias": 14,
+        "empates": 8,
+        "derrotas": 14,
+        "golsPro": 46,
+        "golsContra": 41,
+        "saldo": 5,
+        "pontos": 50
+      },
+      {
+        "posicao": 10,
+        "nome": "São Paulo",
+        "escudo": null,
+        "jogos": 37,
+        "vitorias": 13,
+        "empates": 9,
+        "derrotas": 15,
+        "golsPro": 43,
+        "golsContra": 42,
+        "saldo": 1,
+        "pontos": 48
+      },
+      {
+        "posicao": 11,
+        "nome": "Vasco da Gama",
+        "escudo": null,
+        "jogos": 36,
+        "vitorias": 13,
+        "empates": 8,
+        "derrotas": 15,
+        "golsPro": 47,
+        "golsContra": 52,
+        "saldo": -5,
+        "pontos": 47
+      },
+      {
+        "posicao": 12,
+        "nome": "Coritiba",
+        "escudo": null,
+        "jogos": 37,
+        "vitorias": 12,
+        "empates": 10,
+        "derrotas": 15,
+        "golsPro": 43,
+        "golsContra": 54,
+        "saldo": -11,
+        "pontos": 46
+      },
+      {
+        "posicao": 13,
+        "nome": "Vitória",
+        "escudo": null,
+        "jogos": 37,
+        "vitorias": 12,
+        "empates": 8,
+        "derrotas": 17,
+        "golsPro": 44,
+        "golsContra": 57,
+        "saldo": -13,
+        "pontos": 44
+      },
+      {
+        "posicao": 14,
+        "nome": "Botafogo",
+        "escudo": null,
+        "jogos": 37,
+        "vitorias": 11,
+        "empates": 10,
+        "derrotas": 16,
+        "golsPro": 48,
+        "golsContra": 60,
+        "saldo": -12,
+        "pontos": 43
+      },
+      {
+        "posicao": 15,
+        "nome": "Corinthians",
+        "escudo": null,
+        "jogos": 36,
+        "vitorias": 10,
+        "empates": 11,
+        "derrotas": 15,
+        "golsPro": 41,
+        "golsContra": 43,
+        "saldo": -2,
+        "pontos": 41
+      },
+      {
+        "posicao": 16,
+        "nome": "Grêmio",
+        "escudo": null,
+        "jogos": 36,
+        "vitorias": 10,
+        "empates": 11,
+        "derrotas": 15,
+        "golsPro": 40,
+        "golsContra": 47,
+        "saldo": -7,
+        "pontos": 41
+      },
+      {
+        "posicao": 17,
+        "nome": "Mirassol",
+        "escudo": null,
+        "jogos": 36,
+        "vitorias": 10,
+        "empates": 11,
+        "derrotas": 15,
+        "golsPro": 39,
+        "golsContra": 49,
+        "saldo": -10,
+        "pontos": 41
+      },
+      {
+        "posicao": 18,
+        "nome": "Internacional",
+        "escudo": null,
+        "jogos": 36,
+        "vitorias": 9,
+        "empates": 11,
+        "derrotas": 16,
+        "golsPro": 41,
+        "golsContra": 49,
+        "saldo": -8,
+        "pontos": 38
+      },
+      {
+        "posicao": 19,
+        "nome": "Remo",
+        "escudo": null,
+        "jogos": 37,
+        "vitorias": 7,
+        "empates": 11,
+        "derrotas": 19,
+        "golsPro": 42,
+        "golsContra": 64,
+        "saldo": -22,
+        "pontos": 32
+      },
+      {
+        "posicao": 20,
+        "nome": "Chapecoense",
+        "escudo": null,
+        "jogos": 37,
+        "vitorias": 5,
+        "empates": 9,
+        "derrotas": 23,
+        "golsPro": 37,
+        "golsContra": 74,
+        "saldo": -37,
+        "pontos": 24
+      }
+    ]
+  }
+}
